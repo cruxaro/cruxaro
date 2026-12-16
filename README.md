@@ -4,4 +4,4 @@ I’ve always been curious about how things work and what makes them work better
 
 [See what I’ve been building](https://sidbajoji.dev/)
 
-**GitHub profile note:** My previous profile, `orivstelq`, is currently unavailable. I now use `cruxaro` for my repositories and project updates.
+My main GitHub profile is [@orivstelq](https://github.com/orivstelq).
